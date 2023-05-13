@@ -1,6 +1,6 @@
 
 ## Wiki Disclaimer ##
-* Original Wiki was referenced from [Ionic-Selectable](https://github.com/eakoriakin/ionic-selectable), a mix of new notes are implemented throughout to account for changes in Ionic-Pick. 
+* Original Wiki was referenced from [Ionic-Selectable](https://github.com/eakoriakin/ionic-selectable), a mix of new notes are implemented throughout to account for changes in [Ionic-Selectable](https://github.com/ceotrammell/ionic-pick). 
 ## Continued.. ##
 * [FAQ](#faq)
   * [Why do I get error `Can't bind to 'items' since it isn't a known property of 'ionic-selectable'`?](#why-do-i-get-error-cant-bind-to-items-since-it-isnt-a-known-property-of-ionic-selectable)
