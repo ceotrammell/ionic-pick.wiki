@@ -1496,7 +1496,7 @@ View:
 ## autoSearch
 `Version added: 1.0.7` (Ionic-Pick)
 
-Determines whether or not to automatically search or not. Time is determined by [searchDebounce](#searchdebounce)
+Determines whether or not to automatically search or not. Time is determined by [searchDebounce](#searchdebounce).
 Autosearch depends strictly on `(ionInput)`, if autoSearch is set to true, `(ionChange)` becomes redundant and will be ignored. This prevents `(ionChange)` from firing.
 
 ### Type
